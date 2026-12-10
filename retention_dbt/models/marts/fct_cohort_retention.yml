@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: fct_cohort_retention
+    description: "Customer retention by monthly cohort. A cohort is the month of a customer's first completed or in-progress order (cancelled and returned orders excluded)."
+    columns:
+      - name: cohort_month
+        description: "Month of the customer's first valid order."
+        data_tests:
+          - not_null
+      - name: months_since_first_order
+        description: "Months elapsed since the cohort month (0 is the first month)."
+        data_tests:
+          - not_null
+      - name: retention_rate
+        description: "Share of the cohort that placed a valid order in that month."
+        data_tests:
+          - not_null

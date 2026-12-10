@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Orders from the thelook_ecommerce public dataset, lightly cleaned."
+    columns:
+      - name: order_id
+        description: "Unique order identifier."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_id
+        description: "Customer who placed the order."
+        data_tests:
+          - not_null
